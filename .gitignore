@@ -1,0 +1,15 @@
+# Generated artifacts
+output/
+data/cdr_data.csv
+*.log
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and editor files
+.env
+.venv/
+.vscode/
+.DS_Store
